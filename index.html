@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ИРКОН — вентиляция, кондиционирование, фильтрация воздуха</title>
+
+    <!-- Tailwind CDN (быстро для наброска) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-white text-slate-900">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="h-16 flex items-center justify-between">
+          <a href="#" class="flex items-center gap-2 font-semibold tracking-tight">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sky-600 text-white">IR</span>
+            <span>ИРКОН</span>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+            <a class="hover:text-slate-900" href="#services">Услуги</a>
+            <a class="hover:text-slate-900" href="#why">Почему мы</a>
+            <a class="hover:text-slate-900" href="#works">Работы</a>
+            <a class="hover:text-slate-900" href="#faq">FAQ</a>
+            <a class="hover:text-slate-900" href="#contacts">Контакты</a>
+          </nav>
+
+          <div class="flex items-center gap-2">
+            <a
+              href="#form"
+              class="hidden sm:inline-flex items-center justify-center rounded-xl bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-700"
+            >
+              Рассчитать стоимость
+            </a>
+            <a
+              href="tel:+70000000000"
+              class="inline-flex items-center justify-center rounded-xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-900 hover:bg-slate-50"
+              aria-label="Позвонить"
+              title="+7 (000) 000-00-00"
+            >
+              +7 (000) 000-00-00
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main>
+      <section class="relative">
+        <div class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+          <div class="grid gap-8 md:grid-cols-2 md:items-center">
+            <div>
+              <p class="inline-flex items-center gap-2 rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700">
+                Вентиляция • Кондиционирование • Фильтрация
+              </p>
+
+              <h1 class="mt-4 text-3xl md:text-5xl font-semibold leading-tight tracking-tight">
+                Комфортный и чистый воздух <span class="text-sky-600">под ключ</span>
+              </h1>
+
+              <p class="mt-4 text-slate-600 md:text-lg">
+                Проектируем, монтируем и обслуживаем системы для квартир, домов, офисов и коммерческих помещений.
+              </p>
+
+              <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <a
+                  href="#form"
+                  class="inline-flex items-center justify-center rounded-xl bg-sky-600 px-5 py-3 font-medium text-white hover:bg-sky-700"
+                >
+                  Получить расчёт
+                </a>
+                <a
+                  href="#services"
+                  class="inline-flex items-center justify-center rounded-xl border border-slate-300 px-5 py-3 font-medium text-slate-900 hover:bg-slate-50"
+                >
+                  Смотреть услуги
+                </a>
+              </div>
+
+              <div class="mt-6 grid grid-cols-3 gap-3 text-xs text-slate-600">
+                <div class="rounded-xl border border-slate-200 p-3">
+                  <div class="text-slate-900 font-semibold">Гарантия</div>
+                  <div class="mt-1">на работы и оборудование</div>
+                </div>
+                <div class="rounded-xl border border-slate-200 p-3">
+                  <div class="text-slate-900 font-semibold">Чистый монтаж</div>
+                  <div class="mt-1">аккуратно и безопасно</div>
+                </div>
+                <div class="rounded-xl border border-slate-200 p-3">
+                  <div class="text-slate-900 font-semibold">Сервис</div>
+                  <div class="mt-1">обслуживание и замена фильтров</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- визуальный блок -->
+            <div class="relative">
+              <div class="aspect-[4/3] w-full rounded-3xl bg-gradient-to-br from-sky-100 to-slate-100 border border-slate-200 overflow-hidden">
+                <!-- заглушка под изображение -->
+                <div class="h-full w-full p-6 flex flex-col justify-end">
+                  <div class="rounded-2xl bg-white/70 backdrop-blur border border-white p-4">
+                    <div class="text-sm font-semibold">Системы вентиляции и кондиционирования</div>
+                    <div class="mt-1 text-xs text-slate-600">Квартира • Дом • Офис • Коммерция</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="border-t border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Услуги</h2>
+              <p class="mt-2 text-slate-600">От расчёта до монтажа и регулярного обслуживания.</p>
+            </div>
+            <a href="#form" class="hidden md:inline-flex text-sm font-medium text-sky-700 hover:text-sky-800">
+              Оставить заявку →
+            </a>
+          </div>
+
+          <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <article class="rounded-2xl border border-slate-200 p-5 hover:shadow-sm">
+              <div class="text-2xl">🌀</div>
+              <h3 class="mt-3 font-semibold">Вентиляция</h3>
+              <ul class="mt-2 text-sm text-slate-600 space-y-1">
+                <li>Приточная</li>
+                <li>Вытяжная</li>
+                <li>Приточно-вытяжная</li>
+              </ul>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 p-5 hover:shadow-sm">
+              <div class="text-2xl">❄️</div>
+              <h3 class="mt-3 font-semibold">Кондиционирование</h3>
+              <ul class="mt-2 text-sm text-slate-600 space-y-1">
+                <li>Квартиры</li>
+                <li>Дома</li>
+                <li>Офисы</li>
+              </ul>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 p-5 hover:shadow-sm">
+              <div class="text-2xl">🧼</div>
+              <h3 class="mt-3 font-semibold">Фильтрация воздуха</h3>
+              <ul class="mt-2 text-sm text-slate-600 space-y-1">
+                <li>Пыль и аллергены</li>
+                <li>Запахи</li>
+                <li>Тонкая очистка</li>
+              </ul>
+            </article>
+
+            <article class="rounded-2xl border border-slate-200 p-5 hover:shadow-sm">
+              <div class="text-2xl">🔧</div>
+              <h3 class="mt-3 font-semibold">Обслуживание</h3>
+              <ul class="mt-2 text-sm text-slate-600 space-y-1">
+                <li>Чистка</li>
+                <li>Диагностика</li>
+                <li>Замена фильтров</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why -->
+      <section id="why" class="bg-slate-50 border-y border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Почему ИРКОН</h2>
+          <p class="mt-2 text-slate-600">Делаем понятный процесс, аккуратный монтаж и поддержку после установки.</p>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Подбор под бюджет</div>
+              <div class="mt-1 text-sm text-slate-600">Объясним варианты и подберём оптимальное решение.</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Гарантия</div>
+              <div class="mt-1 text-sm text-slate-600">На работы и оборудование (условия прописываем в договоре).</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Чистый монтаж</div>
+              <div class="mt-1 text-sm text-slate-600">Аккуратно, без лишней грязи и с защитой поверхностей.</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Тишина и комфорт</div>
+              <div class="mt-1 text-sm text-slate-600">Подбираем оборудование с учётом уровня шума.</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Сервис</div>
+              <div class="mt-1 text-sm text-slate-600">Регулярное обслуживание и замена фильтров.</div>
+            </div>
+            <div class="rounded-2xl bg-white border border-slate-200 p-5">
+              <div class="font-semibold">✔ Проектирование</div>
+              <div class="mt-1 text-sm text-slate-600">Расчёт и схема под особенности помещения.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Steps -->
+      <section class="border-t border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Как мы работаем</h2>
+
+          <div class="mt-8 grid gap-4 md:grid-cols-4">
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <div class="text-sky-700 font-semibold">1. Заявка</div>
+              <div class="mt-1 text-sm text-slate-600">Оставляете контакты и вводные.</div>
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <div class="text-sky-700 font-semibold">2. Осмотр / расчёт</div>
+              <div class="mt-1 text-sm text-slate-600">Уточняем площадь и задачи.</div>
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <div class="text-sky-700 font-semibold">3. Монтаж</div>
+              <div class="mt-1 text-sm text-slate-600">Установка и настройка системы.</div>
+            </div>
+            <div class="rounded-2xl border border-slate-200 p-5">
+              <div class="text-sky-700 font-semibold">4. Гарантия и сервис</div>
+              <div class="mt-1 text-sm text-slate-600">Поддержка после запуска.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Works -->
+      <section id="works" class="border-t border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <div class="flex items-end justify-between gap-4">
+            <div>
+              <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Примеры работ</h2>
+              <p class="mt-2 text-slate-600">Здесь можно поставить реальные фото объектов (3–6 шт.).</p>
+            </div>
+          </div>
+
+          <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="aspect-[4/3] rounded-2xl border border-slate-200 bg-slate-100"></div>
+            <div class="aspect-[4/3] rounded-2xl border border-slate-200 bg-slate-100"></div>
+            <div class="aspect-[4/3] rounded-2xl border border-slate-200 bg-slate-100"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="bg-slate-50 border-y border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">FAQ</h2>
+
+          <div class="mt-8 grid gap-3 max-w-3xl">
+            <details class="rounded-2xl bg-white border border-slate-200 p-5">
+              <summary class="cursor-pointer font-semibold">Сколько стоит установка?</summary>
+              <p class="mt-2 text-sm text-slate-600">
+                Цена зависит от площади, типа системы и трасс. Оставьте заявку — сделаем расчёт.
+              </p>
+            </details>
+
+            <details class="rounded-2xl bg-white border border-slate-200 p-5">
+              <summary class="cursor-pointer font-semibold">Будет ли шумно?</summary>
+              <p class="mt-2 text-sm text-slate-600">
+                Подбираем оборудование с учётом уровня шума и правильного монтажа.
+              </p>
+            </details>
+
+            <details class="rounded-2xl bg-white border border-slate-200 p-5">
+              <summary class="cursor-pointer font-semibold">Нужно ли обслуживание?</summary>
+              <p class="mt-2 text-sm text-slate-600">
+                Да, для стабильной работы и качества воздуха. Предлагаем сервисные планы.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Form -->
+      <section id="form" class="border-t border-slate-100">
+        <div class="mx-auto max-w-6xl px-4 py-12">
+          <div class="rounded-3xl bg-slate-900 text-white p-6 md:p-10">
+            <div class="grid gap-8 md:grid-cols-2 md:items-center">
+              <div>
+                <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Бесплатный расчёт под ваше помещение</h2>
+                <p class="mt-2 text-white/70">
+                  Оставьте контакты — перезвоним, зададим пару вопросов и предложим варианты по бюджету.
+                </p>
+                <p class="mt-4 text-sm text-white/60">
+                  Нажимая “Отправить”, вы соглашаетесь на обработку персональных данных.
+                </p>
+              </div>
+
+              <form class="grid gap-3">
+                <input
+                  class="h-12 rounded-xl bg-white/10 border border-white/15 px-4 outline-none focus:border-white/40"
+                  type="text"
+                  name="name"
+                  placeholder="Имя"
+                />
+                <input
+                  class="h-12 rounded-xl bg-white/10 border border-white/15 px-4 outline-none focus:border-white/40"
+                  type="tel"
+                  name="phone"
+                  placeholder="Телефон"
+                />
+                <select
+                  class="h-12 rounded-xl bg-white/10 border border-white/15 px-4 outline-none focus:border-white/40 text-white"
+                  name="type"
+                >
+                  <option class="text-slate-900" value="Квартира">Квартира</option>
+                  <option class="text-slate-900" value="Дом">Дом</option>
+                  <option class="text-slate-900" value="Офис">Офис</option>
+                  <option class="text-slate-900" value="Коммерция">Коммерция</option>
+                </select>
+
+                <button
+                  type="submit"
+                  class="h-12 rounded-xl bg-sky-600 hover:bg-sky-700 font-medium"
+                >
+                  Отправить заявку
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer id="contacts" class="border-t border-slate-200">
+        <div class="mx-auto max-w-6xl px-4 py-10">
+          <div class="grid gap-6 md:grid-cols-3">
+            <div>
+              <div class="font-semibold">ИРКОН</div>
+              <div class="mt-2 text-sm text-slate-600">
+                Вентиляция • Кондиционирование • Фильтрация воздуха
+              </div>
+            </div>
+
+            <div class="text-sm text-slate-600">
+              <div class="font-semibold text-slate-900">Контакты</div>
+              <div class="mt-2">Тел: <a class="text-sky-700 hover:text-sky-800" href="tel:+70000000000">+7 (000) 000-00-00</a></div>
+              <div class="mt-1">Почта: <a class="text-sky-700 hover:text-sky-800" href="mailto:info@irkon.ru">info@irkon.ru</a></div>
+            </div>
+
+            <div class="text-sm text-slate-600">
+              <div class="font-semibold text-slate-900">Адрес</div>
+              <div class="mt-2">Иркутск, (укажите адрес)</div>
+              <div class="mt-1">Пн–Сб: 9:00–18:00</div>
+            </div>
+          </div>
+
+          <div class="mt-8 text-xs text-slate-500">
+            © <span id="year"></span> ИРКОН. Все права защищены.
+          </div>
+        </div>
+
+        <script>
+          document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+      </footer>
+    </main>
+  </body>
+</html>
